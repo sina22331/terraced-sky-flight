@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover.jpg", "query": "?shot=1" },
+  { "name": "2-scoop.jpg", "query": "?shot=2" },
+  { "name": "3-board.jpg", "query": "?shot=3" },
+  { "name": "4-festival.jpg", "query": "?shot=4" }
+]
